@@ -13,6 +13,11 @@ In the following lab, the basics of navigating and using a microcontroller were 
 ### Part 1 (Blink Program)
 To begin the lab, the simplest type of function that an arduino can do is used. 
 
+![](https://github.com/mkma246/BAE305-Sp19-Lab5/blob/master/Part1_Blink_Program.pdf)
+
+
+
+
 ### Part 2 (Analog Read)
 
 
