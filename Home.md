@@ -65,7 +65,7 @@ The next picture is the same circuit as the one pictured above, except the butto
 
 ## Test Procedures
 
-`int newVariable;`
+
 ### For Parts 1-3:
 
 
