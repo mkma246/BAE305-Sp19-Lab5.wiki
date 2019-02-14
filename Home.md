@@ -4,14 +4,14 @@
 ### February 14, 2019
 ***
 ## Summary
-In the following lab, the basics of navigating a microcontroller are explored. 
+In the following lab, the basics of navigating and using a microcontroller are explored. 
 
 ## Materials
 
 
 ## Assembly Procedures
 ### Part 1 (Blink Program)
-
+To begin the lab, the simplest type of function that an arduino can do is used. 
 
 ### Part 2 (Analog Read)
 
@@ -51,5 +51,6 @@ In the following lab, the basics of navigating a microcontroller are explored.
 
 ## Discussion Questions
 **1. Compare the performance of each amplifier circuit to its expected theoretical performance with regard to gain**
+
 
 
