@@ -7,21 +7,17 @@
 In the following lab, the basics of navigating and using a microcontroller were explored. This involved designing a circuit that outputs a voltage proportional in value to the light intensity released from an LED, reading the given output with an Arduino. and detecting different light intensities with an Arduino. To successfully do all of these tasks, several variations of circuit design were implemented to run with different Arduino codes for each respective design. 
 
 ## Materials
-
+- Arduino
+- Laptop
+- MiniUSB
 
 ## Assembly Procedures
 ### Part 1 (Blink Program)
-To begin the lab, the simplest type of function that an arduino can do is used. 
+To begin the lab, the simplest Arduino function was completed, which was to turn on an LED light. To do this, the following circuit was designed:
 
 ![image](https://user-images.githubusercontent.com/47017360/52814006-11cf2c00-3069-11e9-91bd-ae54e28cfa67.png)
 
-*This program simply turned on an LED light. 
-
-
-
-
-
-
+Upon the design of the circuit, the Arduino was attached to a computed using a miniUSB cord. By running a given code, the LED light was to be turned on. 
 
 
 ### Part 2 (Analog Read)
