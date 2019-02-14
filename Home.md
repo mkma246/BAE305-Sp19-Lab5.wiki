@@ -4,22 +4,30 @@
 ### February 14, 2019
 ***
 ## Summary
- 
+In the following lab, the basics of navigating a microcontroller are explored. 
 
 ## Materials
 
 
 ## Assembly Procedures
-### Part 1
+### Part 1 (Blink Program)
 
 
-### Part 2
+### Part 2 (Analog Read)
+
+
+### Part 3 (DigitalReadSerial)
+
+
+
+### Part 4 (AnalogInOutSerial)
 
 
 ## Test Equiptment
 
 
 ## Test Procedures
+
 ### For Parts 1-3:
 
 
@@ -31,6 +39,13 @@
 
 
 ### Part 2
+
+
+### Part 3
+
+
+
+### Part 4
 
 
 
