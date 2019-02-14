@@ -4,7 +4,7 @@
 ### February 14, 2019
 ***
 ## Summary
-In the following lab, the basics of navigating and using a microcontroller were explored. This involved designing designing a circuit that outputs a voltage proportional in value to the light intensity released from an LED. 
+In the following lab, the basics of navigating and using a microcontroller were explored. This involved designing a circuit that outputs a voltage proportional in value to the light intensity released from an LED, reading the given output with an Arduino. and detecting different light intensities with an Arduino. To successfully do all of these tasks, several variations of circuit design were implemented to run with different Arduino codes for each respective design. 
 
 ## Materials
 
