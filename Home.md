@@ -16,6 +16,13 @@ To begin the lab, the simplest type of function that an arduino can do is used.
 ![image](https://user-images.githubusercontent.com/47017360/52814006-11cf2c00-3069-11e9-91bd-ae54e28cfa67.png)
 
 
+![](https://github.com/mkma246/BAE305-Sp19-Lab5/blob/master/IMG_0570.JPG)
+
+
+
+
+
+
 
 
 
