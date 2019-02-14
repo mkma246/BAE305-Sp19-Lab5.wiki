@@ -53,7 +53,7 @@ The following picture depicts the switch circuit that did not include the LED li
 The following picture depicts the switch circuit the includes the LED control:
 ![](https://github.com/mkma246/BAE305-Sp19-Lab5/blob/master/IMG_0575.JPG)
 
-
+The next picture is the same circuit as the one pictured above, except the button is set to be closed. This is shown by the blue light that is emitting light on the Arduino. 
 
 
 
