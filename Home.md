@@ -47,12 +47,12 @@ Voltage input into both pins
 
 
 ### Part 3 (DigitalReadSerial)
-
+The following picture depicts the switch circuit that did not include the LED light revisions:
 ![](https://github.com/mkma246/BAE305-Sp19-Lab5/blob/master/IMG_0574.JPG)
 
+The following picture depicts the switch circuit the includes the LED control:
 
 
-*This program creates a lot of 1s consecutively and then oscillates periodically to 0s. 
 
 ### Part 4 (AnalogInOutSerial)
 
