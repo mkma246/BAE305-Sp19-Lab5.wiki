@@ -74,7 +74,7 @@ Voltage input into both pins
 
 
 ### Part 3
-
+Thenever 
 
 
 ### Part 4
