@@ -15,7 +15,7 @@ In the following lab, the basics of navigating and using a microcontroller were 
 - 10kOhm resistor
 - LED light
 - 1kOhm potentiometer
-- A button
+- Circuit button
 
 ## Assembly Procedures
 ### Part 1 (Blink Program)
