@@ -68,13 +68,13 @@ Voltage input into both pins
 
 ## Test Results
 ### Part 1
-
+The circuit constructed for the Blink part of the lab turned on the LED light whenever the program was run through the Arduino. This was the expected results for this part of the lab. 
 
 ### Part 2
 
 
 ### Part 3
-Thenever 
+For the DigitalReadSerial circuit not including the LED light, the results were as follows. Whenever the button created a closed switch position, the Arduino produced 1s as the output showing that the circuit was complete. Whenever the button was changed to the open location, the Arduino output 0s showing that the circuit was no longer complete.
 
 
 ### Part 4
