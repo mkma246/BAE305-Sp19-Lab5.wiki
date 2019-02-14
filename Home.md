@@ -15,7 +15,7 @@ To begin the lab, the simplest type of function that an arduino can do is used.
 
 ![image](https://user-images.githubusercontent.com/47017360/52814006-11cf2c00-3069-11e9-91bd-ae54e28cfa67.png)
 
-
+*This program simply turned on an LED light. 
 
 
 
@@ -44,7 +44,7 @@ To begin the lab, the simplest type of function that an arduino can do is used.
 
 ### Part 3 (DigitalReadSerial)
 
-
+*This program creates a lot of 1s consecutively and then oscillates periodically to 0s. 
 
 ### Part 4 (AnalogInOutSerial)
 
