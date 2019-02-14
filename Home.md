@@ -11,9 +11,10 @@ In the following lab, the basics of navigating and using a microcontroller were 
 - Laptop
 - MiniUSB
 - Multiple Units of Wire
-- Two 220 Ohm resistors
+- 220Ohm resistor
+- 10kOhm resistor
 - LED light
-- 1K potentiometer
+- 1kOhm potentiometer
 - A button
 
 ## Assembly Procedures
