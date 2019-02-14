@@ -55,6 +55,9 @@ The following picture depicts the switch circuit the includes the LED control:
 
 The next picture is the same circuit as the one pictured above, except the button is set to be closed. This is shown by the blue light that is emitting light on the Arduino. 
 
+![](https://github.com/mkma246/BAE305-Sp19-Lab5/blob/master/IMG_0576.JPG)
+
+
 
 
 ### Part 4 (AnalogInOutSerial)
