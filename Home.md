@@ -24,6 +24,7 @@ To begin the lab, the simplest type of function that an arduino can do is used.
 ![](https://github.com/mkma246/BAE305-Sp19-Lab5/blob/master/IMG_0568.JPG)
 
 
+
 ### Part 3 (DigitalReadSerial)
 
 
