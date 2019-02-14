@@ -4,7 +4,7 @@
 ### February 14, 2019
 ***
 ## Summary
-In the following lab, the basics of navigating and using a microcontroller are explored. 
+In the following lab, the basics of navigating and using a microcontroller were explored. This involved designing designing a circuit that outputs a voltage proportional in value to the light intensity released from an LED. 
 
 ## Materials
 
