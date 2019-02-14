@@ -51,6 +51,9 @@ The following picture depicts the switch circuit that did not include the LED li
 ![](https://github.com/mkma246/BAE305-Sp19-Lab5/blob/master/IMG_0574.JPG)
 
 The following picture depicts the switch circuit the includes the LED control:
+![](https://github.com/mkma246/BAE305-Sp19-Lab5/blob/master/IMG_0575.JPG)
+
+
 
 
 
@@ -88,3 +91,5 @@ For the DigitalReadSerial circuit not including the LED light, the results were 
 
 
 
+PROBLEMS:
+set pinmode to OUTPUT in arduino. Inputs and outputs have to me explicitly stated to ensure LED has enough current to turn on
