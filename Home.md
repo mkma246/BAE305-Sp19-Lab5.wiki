@@ -1,6 +1,6 @@
 ## Lab 5 - The Brain (Microcontrollers)
 ***
-### By Julia Parker, Mollye Malone & Nick Henry
+### By Julia Parker, Mollye Malone & Nicholas Henry
 ### February 14, 2019
 ***
 ## Summary
