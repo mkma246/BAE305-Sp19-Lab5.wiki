@@ -26,13 +26,20 @@ To begin the lab, the simplest type of function that an arduino can do is used.
 
 ### Part 2 (Analog Read)
 
+(Step 3 on paper)
 ![](https://github.com/mkma246/BAE305-Sp19-Lab5/blob/master/IMG_0568.JPG)
 
 
 
 
-
+(Step 4 on paper)
 ![](https://github.com/mkma246/BAE305-Sp19-Lab5/blob/master/IMG_0570.JPG)
+
+
+
+(Step 5 on paper)
+![](https://github.com/mkma246/BAE305-Sp19-Lab5/blob/master/IMG_0572.JPG)
+
 
 
 ### Part 3 (DigitalReadSerial)
