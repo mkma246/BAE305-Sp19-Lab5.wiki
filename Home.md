@@ -10,6 +10,11 @@ In the following lab, the basics of navigating and using a microcontroller were 
 - Arduino
 - Laptop
 - MiniUSB
+- Multiple Units of Wire
+- Two 220 Ohm resistors
+- LED light
+- 1K potentiometer
+- A button
 
 ## Assembly Procedures
 ### Part 1 (Blink Program)
