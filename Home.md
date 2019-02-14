@@ -29,17 +29,19 @@ To begin the lab, the simplest type of function that an arduino can do is used.
 (Step 3 on paper)
 ![](https://github.com/mkma246/BAE305-Sp19-Lab5/blob/master/IMG_0568.JPG)
 
-
+*Voltage input into pin A0
 
 
 (Step 4 on paper)
 ![](https://github.com/mkma246/BAE305-Sp19-Lab5/blob/master/IMG_0570.JPG)
 
+*Voltage input into pin A1
 
 
 (Step 5 on paper)
 ![](https://github.com/mkma246/BAE305-Sp19-Lab5/blob/master/IMG_0572.JPG)
 
+Voltage input into both pins
 
 
 ### Part 3 (DigitalReadSerial)
