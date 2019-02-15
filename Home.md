@@ -77,21 +77,30 @@ The next picture is the same circuit as the one pictured above, except the butto
 
 ## Test Results
 ### Part 1
+![](https://github.com/mkma246/BAE305-Sp19-Lab5/blob/master/Part%201.png?raw=true)
+
 The circuit constructed for the Blink part of the lab turned on the LED light whenever the program was run through the Arduino. This was the expected results for this part of the lab. 
 
 ### Part 2
+Changing the code to generate the voltage output instead, our code resembled the image below and produced the output voltage as expected.
+![](https://github.com/mkma246/BAE305-Sp19-Lab5/blob/master/Part%202%20-%20First%20Edit.png?raw=true)
 
+After changing the code again to read both A1 and A0, our code resembled the image below. The voltage outputs generated were as expected. 
+![](https://github.com/mkma246/BAE305-Sp19-Lab5/blob/master/Part%202%20-%20Second%20Edit.png?raw=true)
 
 ### Part 3
-For the DigitalReadSerial circuit not including the LED light, the results were as follows. Whenever the button created a closed switch position, the Arduino produced 1s as the output showing that the circuit was complete. Whenever the button was changed to the open location, the Arduino output 0s showing that the circuit was no longer complete.
+For the DigitalReadSerial circuit not including the LED light, the results were as follows. Whenever the button created a closed switch position, the Arduino produced 1s as the output showing that the circuit was complete. Whenever the button was changed to the open location, the Arduino output 0s showing that the circuit was no longer complete. Below is an example of the code used.
+![](https://github.com/mkma246/BAE305-Sp19-Lab5/blob/master/Part%203%20-%20No%20Edits.png?raw=true)
 
+In order to incorporate an LED in the circuit, the following code was used to obtain expected results -- whenever the button was pressed down, the LED would turn on.
+![](https://github.com/mkma246/BAE305-Sp19-Lab5/blob/master/Part%203%20-%20Edits.png?raw=true)
 
 ### Part 4
 
 
 
 ## Discussion Questions
-**1. Compare the performance of each amplifier circuit to its expected theoretical performance with regard to gain**
+
 
 
 
