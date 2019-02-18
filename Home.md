@@ -4,12 +4,13 @@
 ### February 14, 2019
 ***
 ## Summary
-In the following lab, the basics of navigating and using a microcontroller were explored. This involved designing a circuit that outputs a voltage proportional in value to the light intensity released from an LED, reading the given output with an Arduino. and detecting different light intensities with an Arduino. To successfully do all of these tasks, several variations of circuit design were implemented to run with different Arduino codes for each respective design. 
+In the following lab, the basics of navigating and using an Arduino microcontroller were explored. This involved designing a circuit that outputs a voltage proportional in value to the light intensity released from an LED, reading the given output with an Arduino, and detecting different light intensities with an Arduino. To successfully do all of these tasks, several variations of circuit design were implemented to run with different Arduino codes for each respective design. 
 
 ## Materials
 - Arduino
 - Laptop
-- MiniUSB
+- Breadboard
+- USB to MicroUSB cable
 - Multiple Units of Wire
 - 220Ohm resistor
 - 10kOhm resistor
@@ -19,22 +20,20 @@ In the following lab, the basics of navigating and using a microcontroller were 
 
 ## Assembly Procedures
 ### Part 1 (Blink Program)
-To begin the lab, the simplest Arduino function was completed, which was to turn on an LED light. To do this, the following circuit was designed:
+To begin the lab, one of the simplest Arduino functions was completed, which was to turn on an LED light. To do this, the following circuit was designed:
 
 ![image](https://user-images.githubusercontent.com/47017360/52814006-11cf2c00-3069-11e9-91bd-ae54e28cfa67.png)
 
-Upon the design of the circuit, the Arduino was attached to a computed using a miniUSB cord. By running a given code, the LED light was to be turned on. 
+Upon the design of the circuit, the Arduino was attached to a computer, and the code "Blink" was uploaded and run.
 
 
 ### Part 2 (Analog Read)
-
-(Step 3 on paper)
+Using the program "AnalogReadSerial" and our Arduino, the following circuit was constructed and run (Step 3 on lab manual.)
 ![](https://github.com/mkma246/BAE305-Sp19-Lab5/blob/master/IMG_0568.JPG)
 
 *Voltage input into pin A0
 
-
-(Step 4 on paper)
+After function was established, we made changed to the code to instead display the voltage output (Step 4 of lab manual).
 ![](https://github.com/mkma246/BAE305-Sp19-Lab5/blob/master/IMG_0570.JPG)
 
 *Voltage input into pin A1
