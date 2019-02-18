@@ -34,15 +34,12 @@ Using the program "AnalogReadSerial" and our Arduino, the following circuit was 
 *Voltage input into pin A0
 
 After function was established, we made changed to the code to instead display the voltage output (Step 4 of lab manual).
+
+Next, we changed the program to read A1 instead of A0, which required us to make a few changed to the circuit setup.
 ![](https://github.com/mkma246/BAE305-Sp19-Lab5/blob/master/IMG_0570.JPG)
 
-*Voltage input into pin A1
-
-
-(Step 5 on paper)
+Finally, changing the circuit again, we changed the program to read the voltage of A1 and A0 simultaneously. 
 ![](https://github.com/mkma246/BAE305-Sp19-Lab5/blob/master/IMG_0572.JPG)
-
-Voltage input into both pins
 
 
 ### Part 3 (DigitalReadSerial)
