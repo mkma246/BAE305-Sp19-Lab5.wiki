@@ -43,20 +43,18 @@ Finally, changing the circuit again, we changed the program to read the voltage 
 
 
 ### Part 3 (DigitalReadSerial)
-The following picture depicts the switch circuit that did not include the LED light revisions:
+After downloading and uploading the Arduino program "DigitalReadSerial" we constructed a circuit to match the program specifications. The following picture depicts the first iteration of our DigitalReadSerial circuit design:
 ![](https://github.com/mkma246/BAE305-Sp19-Lab5/blob/master/IMG_0574.JPG)
 
-The following picture depicts the switch circuit the includes the LED control:
+After function of the circuit was established, we made changed to the code in order to control an LED with the button. The following picture depicts the switch circuit the includes the LED control:
 ![](https://github.com/mkma246/BAE305-Sp19-Lab5/blob/master/IMG_0575.JPG)
 
 The next picture is the same circuit as the one pictured above, except the button is set to be closed. This is shown by the blue light that is emitting light on the Arduino. 
 
 ![](https://github.com/mkma246/BAE305-Sp19-Lab5/blob/master/IMG_0576.JPG)
 
-
-
-
 ### Part 4 (AnalogInOutSerial)
+The last program we ran was called "AnalogInOutSerial". The following circuit was 
 
 
 ## Test Equiptment
