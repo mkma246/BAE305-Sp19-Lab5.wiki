@@ -54,8 +54,8 @@ The next picture is the same circuit as the one pictured above, except the butto
 ![](https://github.com/mkma246/BAE305-Sp19-Lab5/blob/master/IMG_0576.JPG)
 
 ### Part 4 (AnalogInOutSerial)
-The last program we ran was called "AnalogInOutSerial". The following circuit was 
-
+The last program we ran was called "AnalogInOutSerial". The following circuit was constructed:
+![](https://github.com/mkma246/BAE305-Sp19-Lab5/blob/master/IMG_2728.JPG?raw=true)
 
 ## Test Equiptment
 
