@@ -47,6 +47,7 @@ Finally, changing the circuit again, we changed the program to read the voltage 
 
 ### Part 3 (DigitalReadSerial)
 After downloading and uploading the Arduino program "DigitalReadSerial" we constructed a circuit to match the program specifications. The following picture depicts the first iteration of our DigitalReadSerial circuit design:
+
 ![](https://github.com/mkma246/BAE305-Sp19-Lab5/blob/master/Screen%20Shot%202019-02-21%20at%2011.04.25%20AM.png?raw=true)
 ![](https://github.com/mkma246/BAE305-Sp19-Lab5/blob/master/IMG_0574.JPG)
 
@@ -59,6 +60,7 @@ The next picture is the same circuit as the one pictured above, except the butto
 
 ### Part 4 (AnalogInOutSerial)
 The last program we ran was called "AnalogInOutSerial". The following circuit was constructed:
+
 ![](https://github.com/mkma246/BAE305-Sp19-Lab5/blob/master/Screen%20Shot%202019-02-21%20at%2011.04.34%20AM.png?raw=true)
 ![](https://github.com/mkma246/BAE305-Sp19-Lab5/blob/master/IMG_2728.JPG?raw=true)
 
