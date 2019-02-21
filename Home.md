@@ -30,6 +30,7 @@ Upon the design of the circuit, the Arduino was attached to a computer, and the 
 
 ### Part 2 (Analog Read)
 Using the program "AnalogReadSerial" and our Arduino, the following circuit was constructed and run (Step 3 on lab manual.)
+
 ![](https://github.com/mkma246/BAE305-Sp19-Lab5/blob/master/Screen%20Shot%202019-02-21%20at%2011.04.16%20AM.png?raw=true)
 ![](https://github.com/mkma246/BAE305-Sp19-Lab5/blob/master/IMG_0568.JPG)
 
