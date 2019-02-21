@@ -22,6 +22,7 @@ In the following lab, the basics of navigating and using an Arduino microcontrol
 ### Part 1 (Blink Program)
 To begin the lab, one of the simplest Arduino functions was completed, which was to turn on an LED light. To do this, the following circuit was designed:
 
+![](https://github.com/mkma246/BAE305-Sp19-Lab5/blob/master/Screen%20Shot%202019-02-21%20at%2011.03.40%20AM.png?raw=true)
 ![image](https://user-images.githubusercontent.com/47017360/52814006-11cf2c00-3069-11e9-91bd-ae54e28cfa67.png)
 
 Upon the design of the circuit, the Arduino was attached to a computer, and the code "Blink" was uploaded and run.
@@ -29,6 +30,7 @@ Upon the design of the circuit, the Arduino was attached to a computer, and the 
 
 ### Part 2 (Analog Read)
 Using the program "AnalogReadSerial" and our Arduino, the following circuit was constructed and run (Step 3 on lab manual.)
+![](https://github.com/mkma246/BAE305-Sp19-Lab5/blob/master/Screen%20Shot%202019-02-21%20at%2011.04.16%20AM.png?raw=true)
 ![](https://github.com/mkma246/BAE305-Sp19-Lab5/blob/master/IMG_0568.JPG)
 
 *Voltage input into pin A0
@@ -44,6 +46,7 @@ Finally, changing the circuit again, we changed the program to read the voltage 
 
 ### Part 3 (DigitalReadSerial)
 After downloading and uploading the Arduino program "DigitalReadSerial" we constructed a circuit to match the program specifications. The following picture depicts the first iteration of our DigitalReadSerial circuit design:
+![](https://github.com/mkma246/BAE305-Sp19-Lab5/blob/master/Screen%20Shot%202019-02-21%20at%2011.04.25%20AM.png?raw=true)
 ![](https://github.com/mkma246/BAE305-Sp19-Lab5/blob/master/IMG_0574.JPG)
 
 After function of the circuit was established, we made changed to the code in order to control an LED with the button. The following picture depicts the switch circuit the includes the LED control:
@@ -55,19 +58,21 @@ The next picture is the same circuit as the one pictured above, except the butto
 
 ### Part 4 (AnalogInOutSerial)
 The last program we ran was called "AnalogInOutSerial". The following circuit was constructed:
+![](https://github.com/mkma246/BAE305-Sp19-Lab5/blob/master/Screen%20Shot%202019-02-21%20at%2011.04.34%20AM.png?raw=true)
 ![](https://github.com/mkma246/BAE305-Sp19-Lab5/blob/master/IMG_2728.JPG?raw=true)
 
-## Test Equiptment
-
+## Test Equipment
+-Arduino Program
 
 ## Test Procedures
 
-
 ### For Parts 1-3:
-
+* Establish function of the original circuit
+* Make changes to the circuit build and the code to the specifications given
+* Establish function of the new circuit and obtained desired results
 
 ### Part 4
-
+* Establish function of the circuit
 
 ## Test Results
 ### Part 1
