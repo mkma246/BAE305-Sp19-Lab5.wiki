@@ -98,7 +98,9 @@ In order to incorporate an LED in the circuit, the following code was used to ob
 ![](https://github.com/mkma246/BAE305-Sp19-Lab5/blob/master/Part%203%20-%20Edits.png?raw=true)
 
 ### Part 4
+The following code and outputs were obtained after building the circuit and running the AnalogInOutSerial code provided by Arduino
 
+![](https://github.com/mkma246/BAE305-Sp19-Lab5/blob/master/Part%204.png?raw=true)
 
 
 ## Discussion Questions
