@@ -104,6 +104,14 @@ The following code and outputs were obtained after building the circuit and runn
 
 
 ## Discussion Questions
+** 1. Describe the main sections (declarations, setup, & loop) of an Arduino program and what each section does.**
+1. 
+** 2. Provide a short description of each example program’s operation. Include a schematic for any circuits built for the example programs. (Hint: The Arduino documentation is licensed under Creative Commons Attribution ShareAlike 3.0. With proper citations, you can include the images from the website.)**
+2. 
+** 3. Provide code snippets showing the program modifications you performed. Describe how these modifications worked. If the modifications changed the circuits, include updated schematics.**
+3. 
+** 4. Make sure to include a description of the logic you used to control the LED with a button press.
+4. 
 
 
 
