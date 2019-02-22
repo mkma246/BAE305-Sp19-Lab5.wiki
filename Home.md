@@ -106,7 +106,11 @@ The following code and outputs were obtained after building the circuit and runn
 ## Discussion Questions
 **1. Describe the main sections (declarations, setup, & loop) of an Arduino program and what each section does.**
 
-1. 
+1. The Arduino program begins with introductory comments that explain what the program is doing. These comments come before variable declarations to ensure the user knows the purpose of their program. Variables are usually declared at the very beginning following the introductory comments. All variables used within the code should be listed here. The setup section, which runs once when the program begins, comes after the variable declaration section. Statements that lay the foundation for actions that occur later in the program are put into the setup section. This section is all enclosed within {curly brackets} to indicate where the setup section begins and ends. 
+e.g. void set up() {
+}
+The loop section runs in a continuous loop until turned off or reprogrammed. The statements that carry out the main actions of the program are compiled in this section. As with the set up section, the loop section is also enclosed in curly brackets.
+
 
 **2. Provide a short description of each example program’s operation. Include a schematic for any circuits built for the example programs. (Hint: The Arduino documentation is licensed under Creative Commons Attribution ShareAlike 3.0. With proper citations, you can include the images from the website.)**
 
