@@ -139,7 +139,7 @@ Part 3 to Part 4: The modifications made to transition from part 3 to part 4 inc
 
 **4. Make sure to include a description of the logic you used to control the LED with a button press.**
 
-4. 
+4. The logic used to control the LED with the button press is quite simple. The idea was to use the button as a switch to open or close the circuit. When the circuit was open, the LED was not being provided the current to light it up. However, whenever the circuit closed, the LED had current pass through it, lighting the bulb.
 
 
 
