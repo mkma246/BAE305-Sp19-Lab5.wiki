@@ -122,7 +122,7 @@ Part 2) Analog Read Serial: This program is used to output a given voltage as it
 
 Part 3) Digital Read Serial: The purpose of this program is to evaluate the state of a switch in a circuit. This is completed by monitoring a push button. The output value produced in the arduino function describes the state of the switch. When a 0 is read, the circuit is left open, and when the value is 1, the circuit is closed and complete. 
 
-Part 4) Analog In Out Serial: This program reads the analog input pin and maps the given results within a specific range from 0 to 255. These results are then used in correlation with pulse width modulation of an output pin to brighten or dim the LED light in the circuit. Lastly, the values of the 
+Part 4) Analog In Out Serial: This program reads the analog input pin and maps the given results within a specific range from 0 to 255. These results are then used in correlation with pulse width modulation of an output pin to brighten or dim the LED light in the circuit. Lastly, the output values are displayed from the arduino.
 
 **3. Provide code snippets showing the program modifications you performed. Describe how these modifications worked. If the modifications changed the circuits, include updated schematics.**
 
