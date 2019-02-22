@@ -116,8 +116,9 @@ The loop section runs in a continuous loop until turned off or reprogrammed. The
 
 2. The schematics of the circuits are included in the lab report above. The following descriptions explore the operations of each example program. 
 Part 1) Blink: This program was run in order to simply turn an LED on and off with a one second delay between each change. 
-Part 2) Analog Read Serial: This program was used to measure the amount of resistance present when a given voltage was passed through the potentiometer. It did this by reading analog inputs from the potentiometer.
-Part 3)
+Part 2) Analog Read Serial: This program was used to measure the amount of resistance present when a given voltage was passed through the potentiometer. It did this by reading analog inputs from the potentiometer. This was further modified to read both the A0 and A1 pins. 
+Part 3) Digital Read Serial: 
+Part 4) Analog In Out Serial: 
 
 **3. Provide code snippets showing the program modifications you performed. Describe how these modifications worked. If the modifications changed the circuits, include updated schematics.**
 
