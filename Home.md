@@ -118,9 +118,9 @@ The loop section runs in a continuous loop until turned off or reprogrammed. The
 
 Part 1) Blink: This program was run in order to simply turn an LED on and off with a one second delay between each change. 
 
-Part 2) Analog Read Serial: This program was used to measure the amount of resistance present when a given voltage was passed through the potentiometer. It did this by reading analog inputs from the potentiometer. This was further modified to read both the A0 and A1 pins. 
+Part 2) Analog Read Serial: This program is used to measure the amount of resistance present when a given voltage was passed through the potentiometer. It does this by reading analog inputs from the potentiometer. This was further modified during the lab to read both the A0 and A1 pins. 
 
-Part 3) Digital Read Serial: 
+Part 3) Digital Read Serial: The purpose of this program is to evaluate the state of a switch in a circuit. 
 
 Part 4) Analog In Out Serial: 
 
