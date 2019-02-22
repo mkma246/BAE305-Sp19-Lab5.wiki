@@ -126,7 +126,16 @@ Part 4) Analog In Out Serial: This program reads the analog input pin and maps t
 
 **3. Provide code snippets showing the program modifications you performed. Describe how these modifications worked. If the modifications changed the circuits, include updated schematics.**
 
-3. 
+3. Using the screenshots throughout the test results, each modification within the code may be seen. Each modification made was for the purpose of creating the different outcomes as they were listed in part 2 of the discussion. 
+
+Part 1 to Part 2: The modifications made for the change from part 1 to part 2 include a different use of syntax functions. The "pinMode" function was used in part 1 of the lab, whereas the "Serial.begin" function was used to initiate part 2 of the lab. Furthermore, part 2 of the lab used the "float," "analogRead," and "SerialprintIn" functions during the loop. These modifications allowed for the second part to read the voltage values. Lastly, the modifications made during part 2 of the lab included specifying the values for two sensors instead of one. 
+
+Part 2 to Part 3: Unlink in Part 2 of the lab, Part 3 uses the "pinMode" function in the initialization of the code to make the pushbutton's pin an input and int pushbutton was set to be 2. Furthermore, Part 3 uses "int buttonstate" to read the input pin, but like Part 2, it used the "SerialprintIn" function to print out the state of the switch. 
+
+Incorporating the LED into Part 3: The modifications for this part included naming three initial variables instead of 1, and incorporating the LED into the setup and loop within the code. This was done by using the "pinMode" function a second time in the setup code to make the LED an output, and by incorporating the "digitalWrite" function into the loop.
+
+Part 3 to Part 4: The modifications made to transition from part 3 to part 4 included having different preset constants, only using the "Serialbegin" function in the setup, using the "analogRead" function instead of the "digitalRead" function, and using the "map" and "Serialprint" functions in the final loop. The analog read function read the analog inputs, and the serial print function printed out the results to the serial monitor. 
+
 
 **4. Make sure to include a description of the logic you used to control the LED with a button press.**
 
